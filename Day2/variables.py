@@ -54,8 +54,13 @@ floor_division = num_one // num_two
 area_of_circle = 3.1416*(30)**2
 circum_of_circle = 2*3.1414*30
 
-radius = input("Radius: ")
+radius = int(input("Radius: "))
 
 area_user =3.1416*(radius)**2
 
+#13
 
+firstName = input('Enter your first name: ')
+lastName = input('Enter your last name: ')
+country = input('Enter your country: ')
+age = input('enter your age: ')
