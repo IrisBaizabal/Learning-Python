@@ -6,14 +6,13 @@
 # Ensure the output exactly matches the specified cases ("Deficiency," "Excess," "Normal"). 
 # Pay attention to strict conditional operators: << and ≤≤, >> and ≥≥. Think carefully about all the conditions which you need to use.
 
-A = int(input()) #ideal
-B = int(input()) #not to exceed
-H = int(input()) #what she sleeps
+A = int(input())  # ideal
+B = int(input())  # not to exceed
+H = int(input())  # what she sleeps
 
-if H >= A and H<=B:
+if A <= H <= B:
     print("Normal")
 elif H < A:
     print("Deficiency")
 elif H > B:
     print("Excess")
-    
